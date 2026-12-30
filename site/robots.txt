@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reforgedai.net/sitemap.xml

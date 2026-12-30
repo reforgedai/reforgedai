@@ -1,0 +1,56 @@
+# Secrets and keys: never commit these
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+*.password
+*secret*
+*credentials*
+access.json
+cert.pem
+# Cloudflare tunnel credentials
+.cloudflared/
+[0-9a-f]*-[0-9a-f]*-[0-9a-f]*-[0-9a-f]*-[0-9a-f]*.json
+
+# Visitor data and databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sql
+*.csv
+data/
+
+# Logs, backups and archives
+*.log
+*.gz
+*.zip
+*.tar
+*.bak
+*.old
+*~
+backup/
+backups/
+before-*/
+
+# Python and editor clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Working notes
+copy-review-*.md
+INSTALL-PROMPT.md
+
+# Server side: admin inbox code, web server and service settings, installer
+inbox/
+deploy/
+install.sh
